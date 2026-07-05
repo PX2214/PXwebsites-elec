@@ -1,0 +1,8 @@
+{
+  "name": "Voltex Electrical",
+  "description": "Premium electrician company website for South African market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
